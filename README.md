@@ -19,7 +19,7 @@ When Matomo is on the page, the Hazelchat chat adds three events to the visit, i
 **What you need**
 
 - A Hazelchat account. The Free plan covers one website.
-- Matomo 5 On-Premise (or Matomo for WordPress). The tag needs Matomo Tag Manager, which comes with Matomo.
+- Matomo 6 On-Premise (or Matomo for WordPress). The tag needs Matomo Tag Manager, which comes with Matomo. On Matomo 5, the Marketplace installs version 0.1, which does the same.
 
 ### How to use it
 

@@ -1,6 +1,6 @@
 {
     "name": "Hazelchat",
-    "version": "0.1.0",
+    "version": "1.0.0",
     "description": "Add the Hazelchat AI chat agent with Tag Manager and see chats and enquiries in Matomo, with a ready goal.",
     "keywords": ["chat", "ai", "agent", "chatbot", "enquiries", "goals", "events", "tagmanager", "widget"],
     "license": "GPL-3.0+",
@@ -20,8 +20,8 @@
         "source": "https://github.com/hazelchat-co/matomo-plugin-Hazelchat"
     },
     "require": {
-        "matomo": ">=5.0.0,<6.0.0-b1",
-        "php": ">=7.2.5"
+        "matomo": ">=6.0.0-b1,<7.0.0-b1",
+        "php": ">=8.1.0"
     },
     "onpremise-compatible": true,
     "wordpress-compatible": true

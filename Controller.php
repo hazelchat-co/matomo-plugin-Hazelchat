@@ -39,9 +39,9 @@ class Controller extends \Piwik\Plugin\Controller
                 'matchAttribute' => 'event_action',
                 'pattern' => Hazelchat::GOAL_PATTERN,
                 'patternType' => 'exact',
-                'caseSensitive' => 1,
+                'caseSensitive' => true,
                 'revenue' => 0,
-                'allowMultipleConversionsPerVisit' => 0,
+                'allowMultipleConversionsPerVisit' => false,
                 'description' => Piwik::translate('Hazelchat_GoalDescription'),
             ), array());
         }
